@@ -1,0 +1,1 @@
+start "" "C:\Users\gokal\AppData\Local\Programs\Python\Python312\pythonw.exe" "C:\Users\gokal\Documents\midi monitor\app.py"
